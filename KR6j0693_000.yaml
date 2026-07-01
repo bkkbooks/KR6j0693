@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0693/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經文句
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X13/X13n0285.xml
+    old_id: X13n0285
+hash: sha256:c87b95ecc339a9bf1527b764d208d7968200d21e5f2ec3e45e7605d456f32018

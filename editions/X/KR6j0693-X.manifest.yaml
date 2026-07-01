@@ -1,0 +1,246 @@
+canonical_identifier: bkk:krp/KR6j0693/X/v1
+canonical_location: https://kanripo.org/bkk/KR6j0693/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞嚴經文句
+  identifiers:
+    krp: KR6j0693
+    cbeta: X13n0285
+    cbeta_old_id: X13n0285
+    authorityid: CA0001989
+    json_key: X0285
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X13/X13n0285.xml
+    old_id: X13n0285
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0693_000-X.yaml, hash: 'sha256:c87b95ecc339a9bf1527b764d208d7968200d21e5f2ec3e45e7605d456f32018'}
+  - {seq: 1, filename: KR6j0693_001-X.yaml, hash: 'sha256:4f154faf8bf367ff2c2ee10a358f520e221db3b70302f24f08992eb2e1535e5f'}
+  - {seq: 2, filename: KR6j0693_002-X.yaml, hash: 'sha256:75cb9f77641ed8781e27059bd7ee4aaf37b5cb269c55cc90d222877866736c86'}
+  - {seq: 3, filename: KR6j0693_003-X.yaml, hash: 'sha256:9832ef57d6f3f328740a8890dbb1eaf6b7956bd4f26be54777409550fac38113'}
+  - {seq: 4, filename: KR6j0693_004-X.yaml, hash: 'sha256:13062e45573ed5fbad4f2391000ae153a1d656791038b93b5a965ace2f1b110b'}
+  - {seq: 5, filename: KR6j0693_005-X.yaml, hash: 'sha256:4d625605910951c1beb92cacba8948b6a5ef98d609dfb06f7aae8ca8c9bf8819'}
+  - {seq: 6, filename: KR6j0693_006-X.yaml, hash: 'sha256:36d0af8514f16150d774e22bdf520ac65d200b8bb2be90524d2d81849749e5f1'}
+  - {seq: 7, filename: KR6j0693_007-X.yaml, hash: 'sha256:af1d81efac3f33032e24da5901737c51844bd75f69111313c1f3e5c3c2eb950c'}
+  - {seq: 8, filename: KR6j0693_008-X.yaml, hash: 'sha256:924894f0198823af19e79a72732a5ebe7c18982411b775ee8128b11785ca5055'}
+  - {seq: 9, filename: KR6j0693_009-X.yaml, hash: 'sha256:d9a630f1f857e3d3de5f4d1361d5b0d88201db1e2530c6792405561f61c8c6e7'}
+  - {seq: 10, filename: KR6j0693_010-X.yaml, hash: 'sha256:62fa04dbb8fb5f63e29cae8e57eeebbed5c30c017bb031bec62996214e8cc7af'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0693_000-X.markers.yaml, hash: 'sha256:fae1389dbf2b1727e743ce88abac6107ebaf5fcaec3d0abe7818cf9e7c046b67'}
+  - {seq: 1, role: markers, filename: assets/KR6j0693_001-X.markers.yaml, hash: 'sha256:e76bbc13982791dbf8a0820622c93f67add607513a58ecb1000d61eb3ebfbca9'}
+  - {seq: 2, role: markers, filename: assets/KR6j0693_002-X.markers.yaml, hash: 'sha256:683405fc23571fc653ecdd5aeba85f9837a5256f95df54e08df4211879ae61b7'}
+  - {seq: 3, role: markers, filename: assets/KR6j0693_003-X.markers.yaml, hash: 'sha256:456d860d6c81910fb007519b182afc5be8e11e50de164936a8e46e4eccee77b8'}
+  - {seq: 4, role: markers, filename: assets/KR6j0693_004-X.markers.yaml, hash: 'sha256:3ad914b8f0c2f91da28bf6ffbbec237716faf3630addcbee55e5708579f10812'}
+  - {seq: 5, role: markers, filename: assets/KR6j0693_005-X.markers.yaml, hash: 'sha256:fba09bd7779f81900ecdadcca422be5a3b8510d857a914d295b11391d83eee3b'}
+  - {seq: 6, role: markers, filename: assets/KR6j0693_006-X.markers.yaml, hash: 'sha256:723e4b672e41a4c65dd61b789c6f327d7670521ec78accdc461fd2d5e8e8ffd8'}
+  - {seq: 7, role: markers, filename: assets/KR6j0693_007-X.markers.yaml, hash: 'sha256:bd573ea8bf210da0ba47f9adb724eee976a4366379aa518f6a72a3001b93fd7e'}
+  - {seq: 8, role: markers, filename: assets/KR6j0693_008-X.markers.yaml, hash: 'sha256:3fe544ee5db3685257e0559bb9d9b3335db53c9343df08cb08fd2572c2ed57cb'}
+  - {seq: 9, role: markers, filename: assets/KR6j0693_009-X.markers.yaml, hash: 'sha256:00188252e7b51c6fcf6fa646c0a0f4940d1733d56aacdaddb85995d0a7d0cf09'}
+  - {seq: 10, role: markers, filename: assets/KR6j0693_010-X.markers.yaml, hash: 'sha256:4655955d60abdca3913d85f28113dc1db689a866d5bbfae9128e67d25143c576'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0693_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 27511
+  label: '大佛頂如來密因修證了義諸菩薩
+
+    萬行首楞嚴經卷第一文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0693_X_001-mulu-1
+    span:
+    - body
+    - 33
+    - 33
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0693_X_001-mulu-2
+    span:
+    - body
+    - 205
+    - 205
+  label: 科分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0693_X_001-mulu-3
+    span:
+    - body
+    - 263
+    - 263
+  label: 初序分
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0693_X_001-mulu-4
+    span:
+    - body
+    - 9895
+    - 9895
+  label: 二正宗分
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6j0693_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 24608
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第二文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6j0693_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 24403
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第三文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6j0693_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 23200
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第四文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6j0693_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 18023
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第五文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6j0693_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 19574
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第六文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6j0693_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 19310
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第七文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6j0693_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 21478
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第八文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6j0693_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 18096
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第九文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0693_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 14593
+  label: '大佛頂如來密因修證了義諸菩薩萬行首楞嚴經
+
+    卷第十文句'
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0693_X_010-mulu-1
+    span:
+    - body
+    - 12744
+    - 12744
+  label: 三流通分
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0693_X_010-mulu-2
+    span:
+    - body
+    - 13658
+    - 13658
+  label: No. 285-A 後序
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0693_X_010-mulu-3
+    span:
+    - body
+    - 14279
+    - 14279
+  label: No. 285-B 䟦語
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6j0693_X_010-mulu-4
+    span:
+    - body
+    - 14480
+    - 14480
+  label: No. 285-C 定刻大佛頂經玄義文句䟦
+  type: mulu
+  level: 1
+hash: sha256:918b6ba68010d76b544e10d3cc40e159fccb3d353af062875d0e207049f13e87
